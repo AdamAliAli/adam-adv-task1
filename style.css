@@ -1,0 +1,82 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.library{
+height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+width: 90%;
+margin: 0 auto;
+gap: 50px;
+}
+.controls{
+display: flex;
+justify-content: start;
+gap: 20px;
+
+}
+#searchInput{
+  width: 40%;
+  padding: 20px;
+}
+.controls select{
+  width:40%;
+  padding: 20px;
+}
+#container{
+display: grid;
+grid-template-columns: repeat(4,1fr);
+gap: 10px;
+width: 80%;
+margin: 0 auto;
+
+}
+.card{
+  border: 1px solid black;
+  padding: 20px;
+  border-radius: 10px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+  justify-content: center;
+  /* width: 20%; */
+}
+
+.aa-btn{
+  word-spacing: nowrap ;
+  margin: 0 auto;
+  padding: 10px;
+  border:none ;
+  background-color: black;
+  color: white;
+  border-radius: 10px;
+}
+.d-btn{
+    word-spacing: nowrap ;
+  margin: 0 auto;
+  padding: 10px;
+  border:none ;
+  background-color: rgb(240, 6, 6);
+  color: white;
+  border-radius: 10px;
+}
+@media  screen and (max-width:992px) {
+  #container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    place-items: center;
+    margin: 0 auto;
+    .card{
+      width: 50%;
+      
+    }
+  }
+  
+}
